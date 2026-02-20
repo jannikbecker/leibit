@@ -1,0 +1,213 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<estw>
+  <station name="Köln Steinstraße" short="KSTA" refNr="29">
+    <track calculateDelay="false" isPlatform="false">
+      <block name="29S7703" direction="right"/>
+      <block name="29S7704" direction="right"/>
+    </track>
+  </station>
+
+  <station name="Köln Flughafen Nordwest" short="KFNW" refNr="30" scheduleFile="g30_____.abf">
+    <track name="401" isPlatform="false">
+      <block name="30B421" direction="left"/>
+      <block name="30G401" direction="right"/>
+    </track>
+    <track name="403" isPlatform="false">
+      <block name="29B423" direction="left"/>
+      <block name="30GW401" direction="right"/>
+    </track>
+    <track name="323" isPlatform="false"/>
+    <track name="324" isPlatform="false"/>
+  </station>
+
+  <station name="Porz-Heumar" short="KPH" refNr="31">
+    <track calculateDelay="false" isPlatform="false">
+      <block name="31B337" direction="right"/>
+    </track>
+  </station>
+
+  <station name="Köln-Kalk Vingst" short="KVI" refNr="31" scheduleFile="g31_____.abf">
+    <track name="323" isPlatform="false">
+      <block name="31G323" direction="left"/>
+      <block name="32B173" direction="right"/>
+    </track>
+    <track name="314" isPlatform="false">
+      <block name="31G324" direction="left"/>
+      <block name="31B304" direction="right"/>
+    </track>
+    <track name="327" isPlatform="false">
+      <block name="31B337" direction="left"/>
+    </track>
+    <track name="316" isPlatform="false">
+      <block name="32B176" direction="right"/>
+    </track>
+    <track name="317" isPlatform="false">
+      <block name="31B307" direction="right"/>
+    </track>
+    <track name="318" isPlatform="false">
+      <block name="31B308" direction="right"/>
+    </track>
+  </station>
+
+  <station name="Köln-Kalk Nord Ksf" short="KKANS" refNr="31">
+    <track calculateDelay="false" isPlatform="false">
+      <block name="31B308" direction="left"/>
+      <block name="32B31" direction="right"/>
+      <block name="32B32" direction="right"/>
+    </track>
+  </station>
+
+  <station name="Köln-Kalk" short="KKA" refNr="32" localOrderFile="bf32____.abf">
+    <scheduleFile fileName="g32_____.abf">
+      <track>1</track>
+      <track>2</track>
+      <track>3</track>
+      <track>4</track>
+      <track>106</track>
+      <track>331</track>
+      <track>332</track>
+    </scheduleFile>
+
+    <track name="1">
+      <block name="32G1"/>
+      <alternative track="2"/>
+      <alternative track="3"/>
+      <alternative track="4"/>
+      <alternative track="106"/>
+    </track>
+    <track name="2">
+      <block name="32G2"/>
+      <alternative track="1"/>
+      <alternative track="3"/>
+      <alternative track="4"/>
+      <alternative track="106"/>
+    </track>
+    <track name="3">
+      <block name="32G3"/>
+      <alternative track="1"/>
+      <alternative track="2"/>
+      <alternative track="4"/>
+      <alternative track="106"/>
+    </track>
+    <track name="4">
+      <block name="32G4"/>
+      <alternative track="1"/>
+      <alternative track="2"/>
+      <alternative track="3"/>
+      <alternative track="106"/>
+    </track>
+    <track name="106">
+      <block name="32B106"/>
+      <alternative track="1"/>
+      <alternative track="2"/>
+      <alternative track="3"/>
+      <alternative track="4"/>
+    </track>
+
+    <track name="331" isPlatform="false">
+      <block name="32B31" direction="left"/>
+      <block name="32BK1" direction="right"/>
+      <alternative track="332"/>
+    </track>
+    <track name="332" isPlatform="false">
+      <block name="32G332" direction="left"/>
+      <block name="32BK2" direction="right"/>
+      <alternative track="331"/>
+    </track>
+  </station>
+
+  <station name="Köln Südbrücke" short="KSBR" refNr="32">
+    <track calculateDelay="false" isPlatform="false">
+      <block name="32BK1" direction="left"/>
+      <block name="32BK2" direction="left"/>
+    </track>
+  </station>
+
+  <station name="Köln Trimbornstraße" short="KKTR" refNr="31" scheduleFile="b31_____.abf" displayName="Trimbornstr.">
+    <track name="107" calculateDelay="false" displayName="2">
+      <block name="31B107"/>
+    </track>
+    <track name="136" calculateDelay="false" displayName="1">
+      <block name="31B136"/>
+    </track>
+  </station>
+
+  <station name="Köln Posthof" short="KKPO" refNr="82">
+    <track calculateDelay="false" isPlatform="false">
+      <block name="82SV186" direction="left"/>
+      <block name="31B137" direction="left"/>
+    </track>
+  </station>
+
+  <station name="Köln Gummersbacher Straße" short="KKGU" refNr="33" scheduleFile="g33_____.abf">
+    <track name="213" isPlatform="false">
+      <block name="33B233" direction="left"/>
+      <block name="79B203" direction="right"/>
+    </track>
+    <track name="214" isPlatform="false">
+      <block name="32B134" direction="left"/>
+      <block name="33B204" direction="right"/>
+    </track>
+    <track name="212" isPlatform="false">
+      <block name="78B945" direction="right"/>
+    </track>
+  </station>
+
+  <station name="Köln Messe/Deutz (tief)" short="KKDT" refNr="78">
+    <track calculateDelay="false" isPlatform="false">
+      <block name="78B945" direction="left"/>
+    </track>
+  </station>
+
+  <station name="Köln-Mülheim" short="KKM" refNr="77">
+    <track calculateDelay="false" isPlatform="false">
+      <block name="77B266" direction="right"/>
+      <block name="77B866" direction="right"/>
+      <block name="77S263" direction="right"/>
+      <block name="77S863" direction="right"/>
+    </track>
+  </station>
+
+  <station name="Köln Deutzerfeld" short="KKD" refNr="73">
+    <track calculateDelay="false" isPlatform="false">
+      <block name="73B678" direction="right"/>
+      <block name="79B681" direction="right"/>
+    </track>
+  </station>
+
+  <station name="Köln Messe/Deutz (Fernbahn)" short="KKDZ" refNr="79" scheduleFile="g79_____.abf" localOrderFile="bf79____.abf" displayName="K-Messe/Deutz">
+    <track name="1">
+      <block name="79G1"/>
+    </track>
+    <track name="2">
+      <block name="79G2"/>
+    </track>
+    <track name="3">
+      <block name="79G3"/>
+    </track>
+    <track name="4">
+      <block name="79G4"/>
+    </track>
+    <track name="5">
+      <block name="79G5"/>
+    </track>
+    <track name="6">
+      <block name="79G6"/>
+    </track>
+    <track name="7">
+      <block name="79G7"/>
+    </track>
+    <track name="8">
+      <block name="79G8"/>
+    </track>
+  </station>
+
+  <station name="Köln Hbf Fernbahn" short="KK F" refNr="80">
+    <track calculateDelay="false" isPlatform="false">
+      <block name="80S211" direction="left"/>
+      <block name="80S221" direction="left"/>
+      <block name="80S231" direction="left"/>
+      <block name="70B240" direction="left"/>
+    </track>
+  </station>
+</estw>
