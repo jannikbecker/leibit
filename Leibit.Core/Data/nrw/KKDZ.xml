@@ -163,6 +163,7 @@
     <track calculateDelay="false" isPlatform="false">
       <block name="77B266" direction="right"/>
       <block name="77B866" direction="right"/>
+      <block name="77B463" direction="right"/>
       <block name="77S263" direction="right"/>
       <block name="77S863" direction="right"/>
     </track>
