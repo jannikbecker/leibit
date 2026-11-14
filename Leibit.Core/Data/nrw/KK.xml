@@ -115,6 +115,9 @@
       <block name="80G012"/>
       <block name="80G014"/>
       <block name="80G015"/>
+      <block name="80S1W"/>
+      <block name="80S1M"/>
+      <block name="80S1O"/>
     </track>
     <track name="2">
       <block name="80G022"/>
@@ -124,6 +127,9 @@
       <block name="80G026"/>
       <block name="80G027"/>
       <block name="80G028"/>
+      <block name="80S2W"/>
+      <block name="80S2M"/>
+      <block name="80S2O"/>
     </track>
     <track name="3">
       <block name="80G031"/>
@@ -134,6 +140,9 @@
       <block name="80G036"/>
       <block name="80G037"/>
       <block name="80G038"/>
+      <block name="80S3W"/>
+      <block name="80S3M"/>
+      <block name="80S3O"/>
     </track>
     <track name="4">
       <block name="80G041"/>
@@ -145,6 +154,9 @@
       <block name="80G047"/>
       <block name="80G048"/>
       <block name="80G049"/>
+      <block name="80S4W"/>
+      <block name="80S4M"/>
+      <block name="80S4O"/>
     </track>
     <track name="5">
       <block name="80G051"/>
@@ -156,6 +168,9 @@
       <block name="80G057"/>
       <block name="80G058"/>
       <block name="80G059"/>
+      <block name="80S5W"/>
+      <block name="80S5M"/>
+      <block name="80S5O"/>
     </track>
     <track name="6">
       <block name="80G061"/>
@@ -167,6 +182,9 @@
       <block name="80G067"/>
       <block name="80G068"/>
       <block name="80G069"/>
+      <block name="80S6W"/>
+      <block name="80S6M"/>
+      <block name="80S6O"/>
     </track>
     <track name="7">
       <block name="80G071"/>
@@ -177,6 +195,9 @@
       <block name="80G076"/>
       <block name="80G077"/>
       <block name="80G078"/>
+      <block name="80S7W"/>
+      <block name="80S7M"/>
+      <block name="80S7O"/>
     </track>
     <track name="8">
       <block name="80G081"/>
@@ -187,6 +208,9 @@
       <block name="80G086"/>
       <block name="80G087"/>
       <block name="80G088"/>
+      <block name="80S8W"/>
+      <block name="80S8M"/>
+      <block name="80S8O"/>
     </track>
     <track name="9">
       <block name="80G091"/>
@@ -196,6 +220,9 @@
       <block name="80G095"/>
       <block name="80G096"/>
       <block name="80G097"/>
+      <block name="80S9W"/>
+      <block name="80S9M"/>
+      <block name="80S9O"/>
     </track>
   </station>
 
