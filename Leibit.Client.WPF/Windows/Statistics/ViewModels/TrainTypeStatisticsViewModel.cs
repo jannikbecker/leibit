@@ -43,7 +43,7 @@ namespace Leibit.Client.WPF.Windows.Statistics.ViewModels
         #region [HasDelayedTrains]
         public bool HasDelayedTrains
         {
-            get => CurrentStatistics.TrainWithGreatestDelay != null;
+            get => CurrentStatistics?.TrainWithGreatestDelay != null;
         }
         #endregion
 
