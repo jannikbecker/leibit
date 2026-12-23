@@ -1,0 +1,333 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<estw>
+  <station name="Köln Trimbornstraße" short="KKTR" refNr="31" scheduleFile="v31_____.abf" displayName="Trimbornstr.">
+    <track name="107" calculateDelay="false" displayName="2">
+      <block name="31S107"/>
+    </track>
+    <track name="136" calculateDelay="false" displayName="1"/>
+  </station>
+
+  <station name="Köln-Buchforst" short="KKBH" refNr="77" scheduleFile="b77_____.abf" displayName="K-Buchforst">
+    <track name="176" calculateDelay="false" displayName="1">
+      <block name="81B176"/>
+    </track>
+    <track name="179" calculateDelay="false" displayName="2">
+      <block name="77B179"/>
+    </track>
+  </station>
+  
+  <station name="Köln Zoobrücke Wendeanlage" short="KKZO" refNr="81" scheduleFile="g81_____.abf" localOrderFile="bf81____.abf">
+    <track name="170">
+      <block name="81G170"/>
+      <alternative track="170"/>
+    </track>
+    <track name="173" isPlatform="false">
+      <block name="81B177" direction="left"/>
+      <block name="81B165" direction="right"/>
+      <alternative track="174"/>
+    </track>
+    <track name="174" isPlatform="false">
+      <block name="81B172" direction="left"/>
+      <block name="82B166" direction="right"/>
+      <alternative track="173"/>
+    </track>
+  </station>
+
+  <station name="Köln Posthof" short="KKPO" refNr="82" scheduleFile="g82_____.abf">
+    <track name="181" isPlatform="false">
+      <block name="31B137" direction="left"/>
+      <block name="83G159" direction="right"/>
+    </track>
+    <track name="182" isPlatform="false">
+      <block name="82B186" direction="left"/>
+      <block name="83G156" direction="right"/>
+    </track>
+    <track name="162" isPlatform="false">
+      <block name="82B166" direction="left"/>
+    </track>
+    <track name="163" isPlatform="false">
+      <block name="81B165" direction="left"/>
+    </track>
+  </station>
+
+  <station name="Köln Messe/Deutz (S-Bahn)" short="KKDZB" refNr="83" scheduleFile="g83_____.abf" displayName="K-Messe/Deutz">
+    <track name="9">
+      <block name="83G154"/>
+    </track>
+    <track name="10">
+      <block name="83G155"/>
+    </track>
+  </station>
+
+  <station name="Köln Gummersbacher Straße" short="KKGU" refNr="33">
+    <track calculateDelay="false" isPlatform="false">
+      <block name="79S203" direction="right"/>
+      <block name="33S204" direction="right"/>
+    </track>
+  </station>
+
+  <station name="Köln-Mülheim" short="KKM" refNr="77">
+    <track calculateDelay="false" isPlatform="false">
+      <block name="77S266" direction="right"/>
+      <block name="77S866" direction="right"/>
+      <block name="77S463" direction="right"/>
+      <block name="79S651" direction="right"/>
+      <block name="79S661" direction="right"/>
+    </track>
+  </station>
+
+  <station name="Köln Deutzerfeld" short="KKD" refNr="73">
+    <track calculateDelay="false" isPlatform="false">
+      <block name="73S678" direction="right"/>
+      <block name="79SW648" direction="right"/>
+    </track>
+  </station>
+
+  <station name="Köln Messe/Deutz (Fernbahn)" short="KKDZ" refNr="79" scheduleFile="v79_____.abf" displayName="K-Messe/Deutz">
+    <track name="1">
+      <block name="79S601"/>
+    </track>
+    <track name="2">
+      <block name="79S602"/>
+    </track>
+    <track name="3">
+      <block name="79S603"/>
+    </track>
+    <track name="4">
+      <block name="79S604"/>
+    </track>
+    <track name="5">
+      <block name="79S605"/>
+    </track>
+    <track name="6">
+      <block name="79S606"/>
+    </track>
+    <track name="7">
+      <block name="79S607"/>
+    </track>
+    <track name="8">
+      <block name="79S608"/>
+    </track>
+  </station>
+
+  <station name="Köln Hbf Fernbahn" short="KK F" refNr="80" scheduleFile="g80_____.abf" localOrderFile="bf80____.abf" displayName="Köln Hbf">
+    <track name="1">
+      <block name="80G012"/>
+      <block name="80G014"/>
+      <block name="80G015"/>
+      <block name="80S1W"/>
+      <block name="80S1M"/>
+      <block name="80S1O"/>
+    </track>
+    <track name="2">
+      <block name="80G022"/>
+      <block name="80G023"/>
+      <block name="80G024"/>
+      <block name="80G025"/>
+      <block name="80G026"/>
+      <block name="80G027"/>
+      <block name="80G028"/>
+      <block name="80S2W"/>
+      <block name="80S2M"/>
+      <block name="80S2O"/>
+    </track>
+    <track name="3">
+      <block name="80G031"/>
+      <block name="80G032"/>
+      <block name="80G033"/>
+      <block name="80G034"/>
+      <block name="80G035"/>
+      <block name="80G036"/>
+      <block name="80G037"/>
+      <block name="80G038"/>
+      <block name="80S3W"/>
+      <block name="80S3M"/>
+      <block name="80S3O"/>
+    </track>
+    <track name="4">
+      <block name="80G041"/>
+      <block name="80G042"/>
+      <block name="80G043"/>
+      <block name="80G044"/>
+      <block name="80G045"/>
+      <block name="80G046"/>
+      <block name="80G047"/>
+      <block name="80G048"/>
+      <block name="80G049"/>
+      <block name="80S4W"/>
+      <block name="80S4M"/>
+      <block name="80S4O"/>
+    </track>
+    <track name="5">
+      <block name="80G051"/>
+      <block name="80G052"/>
+      <block name="80G053"/>
+      <block name="80G054"/>
+      <block name="80G055"/>
+      <block name="80G056"/>
+      <block name="80G057"/>
+      <block name="80G058"/>
+      <block name="80G059"/>
+      <block name="80S5W"/>
+      <block name="80S5M"/>
+      <block name="80S5O"/>
+    </track>
+    <track name="6">
+      <block name="80G061"/>
+      <block name="80G062"/>
+      <block name="80G063"/>
+      <block name="80G064"/>
+      <block name="80G065"/>
+      <block name="80G066"/>
+      <block name="80G067"/>
+      <block name="80G068"/>
+      <block name="80G069"/>
+      <block name="80S6W"/>
+      <block name="80S6M"/>
+      <block name="80S6O"/>
+    </track>
+    <track name="7">
+      <block name="80G071"/>
+      <block name="80G072"/>
+      <block name="80G073"/>
+      <block name="80G074"/>
+      <block name="80G075"/>
+      <block name="80G076"/>
+      <block name="80G077"/>
+      <block name="80G078"/>
+      <block name="80S7W"/>
+      <block name="80S7M"/>
+      <block name="80S7O"/>
+    </track>
+    <track name="8">
+      <block name="80G081"/>
+      <block name="80G082"/>
+      <block name="80G083"/>
+      <block name="80G084"/>
+      <block name="80G085"/>
+      <block name="80G086"/>
+      <block name="80G087"/>
+      <block name="80G088"/>
+      <block name="80S8W"/>
+      <block name="80S8M"/>
+      <block name="80S8O"/>
+    </track>
+    <track name="9">
+      <block name="80G091"/>
+      <block name="80G092"/>
+      <block name="80G093"/>
+      <block name="80G094"/>
+      <block name="80G095"/>
+      <block name="80G096"/>
+      <block name="80G097"/>
+      <block name="80S9W"/>
+      <block name="80S9M"/>
+      <block name="80S9O"/>
+    </track>
+  </station>
+
+  <station name="Köln Hbf S-Bahn" short="KK S" refNr="84" scheduleFile="g84_____.abf" localOrderFile="bf84____.abf" displayName="Köln Hbf">
+    <track name="10">
+      <block name="84G110"/>
+      <block name="84G114"/>
+      <alternative track="11"/>
+    </track>
+    <track name="11">
+      <block name="84G111"/>
+      <block name="84G115"/>
+      <alternative track="10"/>
+    </track>
+
+    <track name="118">
+      <block name="85G118"/>
+      <alternative track="119"/>
+    </track>
+    <track name="119">
+      <block name="84G119"/>
+      <alternative track="118"/>
+    </track>
+  </station>
+
+  <station name="Köln Hansaring" short="KKHR" refNr="85" scheduleFile="g85_____.abf" localOrderFile="bf85____.abf" displayName="K-Hansaring">
+    <track name="122">
+      <block name="85G122"/>
+    </track>
+    <track name="123">
+      <block name="85G123"/>
+    </track>
+  </station>
+
+  <station name="Köln Hansaring Wendeanlage" short="KKHRW" refNr="86" scheduleFile="g86_____.abf" localOrderFile="bf86____.abf">
+    <track name="141">
+      <block name="86G141"/>
+    </track>
+    <track name="142">
+      <block name="86G142"/>
+    </track>
+  </station>
+
+  <station name="Köln-Nippes Pbf" short="KKN P" refNr="87" displayName="K-Nippes">
+    <scheduleFile fileName="v87_____.abf">
+      <track>2</track>
+    </scheduleFile>
+    
+    <track name="2" calculateDelay="false">
+      <block name="87S504"/>
+    </track>
+  </station>
+
+  <station name="Köln-Nippes" short="KKN" refNr="87">
+    <track calculateDelay="false" isPlatform="false">
+      <block name="80G513" direction="left"/>
+      <block name="91S528" direction="left"/>
+    </track>
+  </station>
+
+  <station name="Köln-Ehrenfeld" short="KKER" refNr="36">
+    <track calculateDelay="false" isPlatform="false">
+      <block name="36S101" direction="left"/>
+      <block name="80B113" direction="left"/>
+      <block name="55S41" direction="left"/>
+      <block name="85B137" direction="left"/>
+    </track>
+  </station>
+
+  <station name="Köln Bbf" short="KKB" refNr="80">
+    <track calculateDelay="false" isPlatform="false">
+      <block name="80S8" direction="left"/>
+      <block name="80B005" direction="left"/>
+      <block name="80BV326" direction="left"/>
+      <block name="80BV327" direction="left"/>
+      <block name="80BV356" direction="left"/>
+      <block name="80BV357" direction="left"/>
+    </track>
+  </station>
+
+  <station name="Köln West" short="KKW" refNr="49" scheduleFile="v49_____.abf" displayName="K-West">
+    <track name="1" calculateDelay="false">
+      <block name="80B713"/>
+    </track>
+    <track name="2" calculateDelay="false">
+      <block name="49S118"/>
+    </track>
+  </station>
+
+  <station name="Köln Süd" short="KKS" refNr="48" displayName="K-Süd">
+    <scheduleFile fileName="v48_____.abf">
+      <track>4</track>
+    </scheduleFile>
+    
+    <track name="3" calculateDelay="false">
+      <block name="48S3"/>
+    </track>
+    <track name="4" calculateDelay="false">
+      <block name="48S4"/>
+    </track>
+  </station>
+
+  <station name="Hürth-Kalscheuren" short="KKAS" refNr="45">
+    <track calculateDelay="false" isPlatform="false">
+      <block name="45S4" direction="left"/>
+    </track>
+  </station>
+</estw>

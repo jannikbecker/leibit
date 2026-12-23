@@ -164,6 +164,7 @@
             <controls:LeibitDataGridColumn Header="Zugstatus" FieldName="State" />
             <controls:LeibitDataGridColumn Header="Gleis" FieldName="Track.Name" />
             <controls:LeibitDataGridColumn Header="Abw. Gleis" FieldName="LiveTrack.Name" />
+            <controls:LeibitDataGridColumn Header="Bem" FieldName="Remark" />
             <controls:LeibitDataGridColumn Header="Start" FieldName="Schedule.Start" />
             <controls:LeibitDataGridColumn Header="Ziel" FieldName="Schedule.Destination" />
         </controls:LeibitDataGrid.Columns>
@@ -187,8 +188,9 @@
                     <entities:GridColumnSetting ColumnName="State" Position="13" Width="80"/>
                     <entities:GridColumnSetting ColumnName="Track.Name" Position="14" Width="50"/>
                     <entities:GridColumnSetting ColumnName="LiveTrack.Name" Position="15" Width="65"/>
-                    <entities:GridColumnSetting ColumnName="Schedule.Start" Position="16" Width="120"/>
-                    <entities:GridColumnSetting ColumnName="Schedule.Destination" Position="17" Width="120"/>
+                    <entities:GridColumnSetting ColumnName="Remark" Position="16" Width="50"/>
+                    <entities:GridColumnSetting ColumnName="Schedule.Start" Position="17" Width="120"/>
+                    <entities:GridColumnSetting ColumnName="Schedule.Destination" Position="18" Width="120"/>
                 </entities:GridSetting.ColumnSettings>
 
                 <entities:GridSetting.GroupedColumns>
