@@ -54,6 +54,8 @@ namespace Leibit.Entities
         SystemState = 8,
         TrainComposition = 9,
         Display = 10,
+        CurrentStatistics = 11,
+        HistoricalStatistics = 12,
     }
 
     public enum eTrainState
@@ -81,5 +83,12 @@ namespace Leibit.Entities
         Disabled = 0,
         Fix = 1,
         Random = 2,
+    }
+
+    public enum eHistoricalStatisticsType
+    {
+        All = 0,
+        OnlyPassengerTrains = 1,
+        OnlyFreightFrains = 2,
     }
 }
