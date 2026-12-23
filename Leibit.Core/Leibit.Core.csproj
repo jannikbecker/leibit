@@ -72,6 +72,7 @@
     <None Remove="Data\nord\TrainNumbers.xml" />
     <None Remove="Data\nrw\EHG.xml" />
     <None Remove="Data\nrw\KK.xml" />
+    <None Remove="Data\nrw\KKDZ.xml" />
     <None Remove="Data\nrw\KKM.xml" />
     <None Remove="Data\nrw\KSO.xml" />
     <None Remove="Data\nrw\KW.xml" />
@@ -177,6 +178,7 @@
     <EmbeddedResource Include="Data\nord\TrainNumbers.xml" />
     <EmbeddedResource Include="Data\nrw\EHG.xml" />
     <EmbeddedResource Include="Data\nrw\KK.xml" />
+    <EmbeddedResource Include="Data\nrw\KKDZ.xml" />
     <EmbeddedResource Include="Data\nrw\KKM.xml" />
     <EmbeddedResource Include="Data\nrw\KSO.xml" />
     <EmbeddedResource Include="Data\nrw\KW.xml" />
