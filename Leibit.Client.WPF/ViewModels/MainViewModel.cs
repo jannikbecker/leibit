@@ -15,6 +15,8 @@ using Leibit.Client.WPF.Windows.LocalOrders.ViewModels;
 using Leibit.Client.WPF.Windows.LocalOrders.Views;
 using Leibit.Client.WPF.Windows.Settings.ViewModels;
 using Leibit.Client.WPF.Windows.Settings.Views;
+using Leibit.Client.WPF.Windows.Statistics.ViewModels;
+using Leibit.Client.WPF.Windows.Statistics.Views;
 using Leibit.Client.WPF.Windows.SystemState.ViewModels;
 using Leibit.Client.WPF.Windows.SystemState.Views;
 using Leibit.Client.WPF.Windows.TimeTable.ViewModels;
@@ -83,6 +85,8 @@ namespace Leibit.Client.WPF.ViewModels
         private CommandHandler m_TrainProgressInformationCommand;
         private CommandHandler m_TimeTableCommand;
         private CommandHandler m_DisplayCommand;
+        private CommandHandler m_CurrentStatisticsCommand;
+        private CommandHandler m_HistoricalStatisticsCommand;
         private CommandHandler m_TrainScheduleCommand;
         private CommandHandler m_SystemStateCommand;
         private CommandHandler m_RemindersCommand;
@@ -133,6 +137,8 @@ namespace Leibit.Client.WPF.ViewModels
             m_TrainProgressInformationCommand = new CommandHandler(__ShowTrainProgressInformationWindow, false);
             m_TimeTableCommand = new CommandHandler<Station>(__ShowTimeTableWindow, true);
             m_DisplayCommand = new CommandHandler(__ShowDisplay, false);
+            m_CurrentStatisticsCommand = new CommandHandler(__ShowCurrentStatistics, false);
+            m_HistoricalStatisticsCommand = new CommandHandler(__ShowHistoricalStatistics, false);
             m_TrainScheduleCommand = new CommandHandler(__ShowTrainScheduleWindow, false);
             m_SystemStateCommand = new CommandHandler(__ShowSystemStateWindow, false);
             m_RemindersCommand = new CommandHandler(OpenRemindersDialog.Open, false);
@@ -234,6 +240,20 @@ namespace Leibit.Client.WPF.ViewModels
 
                 if (!value)
                     TrainScheduleNumber = null;
+            }
+        }
+        #endregion
+
+        #region [IsStatisticsDropDownOpen]
+        public bool IsStatisticsDropDownOpen
+        {
+            get
+            {
+                return Get<bool>();
+            }
+            set
+            {
+                Set(value);
             }
         }
         #endregion
@@ -413,6 +433,20 @@ namespace Leibit.Client.WPF.ViewModels
         }
         #endregion
 
+        #region [AreStatisticsEnabled]
+        public bool AreStatisticsEnabled
+        {
+            get
+            {
+                return Get<bool>();
+            }
+            private set
+            {
+                Set(value);
+            }
+        }
+        #endregion
+
         #region [TrainScheduleNumber]
         public int? TrainScheduleNumber
         {
@@ -553,6 +587,26 @@ namespace Leibit.Client.WPF.ViewModels
             get
             {
                 return m_DisplayCommand;
+            }
+        }
+        #endregion
+
+        #region [CurrentStatisticsCommand]
+        public ICommand CurrentStatisticsCommand
+        {
+            get
+            {
+                return m_CurrentStatisticsCommand;
+            }
+        }
+        #endregion
+
+        #region [HistoricalStatisticsCommand]
+        public ICommand HistoricalStatisticsCommand
+        {
+            get
+            {
+                return m_HistoricalStatisticsCommand;
             }
         }
         #endregion
@@ -959,6 +1013,16 @@ namespace Leibit.Client.WPF.ViewModels
 
                             break;
 
+                        case eChildWindowType.CurrentStatistics:
+                            Window = new CurrentStatisticsView();
+                            ViewModel = new CurrentStatisticsViewModel(Window.Dispatcher, m_CurrentArea);
+                            break;
+
+                        case eChildWindowType.HistoricalStatistics:
+                            Window = new HistoricalStatisticsView();
+                            ViewModel = new HistoricalStatisticsViewModel(Window.Dispatcher, m_CurrentArea);
+                            break;
+
                         default:
                             continue;
                     }
@@ -1041,6 +1105,10 @@ namespace Leibit.Client.WPF.ViewModels
                     else
                         SerializedWindow.Tag += displayViewModel.SelectedTrack?.Name;
                 }
+                else if (Window.DataContext is CurrentStatisticsViewModel)
+                    SerializedWindow.Type = eChildWindowType.CurrentStatistics;
+                else if (Window.DataContext is HistoricalStatisticsViewModel)
+                    SerializedWindow.Type = eChildWindowType.HistoricalStatistics;
                 else
                     continue;
 
@@ -1197,6 +1265,30 @@ namespace Leibit.Client.WPF.ViewModels
         }
         #endregion
 
+        #region [__ShowCurrentStatistics]
+        private void __ShowCurrentStatistics()
+        {
+            IsStatisticsDropDownOpen = false;
+
+            var window = new CurrentStatisticsView();
+            window.DataContext = new CurrentStatisticsViewModel(window.Dispatcher, m_CurrentArea);
+
+            __OpenChildWindow(window);
+        }
+        #endregion
+
+        #region [__ShowHistoricalStatistics]
+        private void __ShowHistoricalStatistics()
+        {
+            IsStatisticsDropDownOpen = false;
+
+            var window = new HistoricalStatisticsView();
+            window.DataContext = new HistoricalStatisticsViewModel(window.Dispatcher, m_CurrentArea);
+
+            __OpenChildWindow(window);
+        }
+        #endregion
+
         #region [__ShowTrainScheduleWindow]
         private void __ShowTrainScheduleWindow()
         {
@@ -1314,6 +1406,7 @@ namespace Leibit.Client.WPF.ViewModels
 
                 vm.StatusBarTextChanged += (sender, text) => __ShowStatusBarInfo(text);
                 vm.ReportProgress += __ReportProgress;
+                vm.RefreshRequested += (_, _) => __RefreshChildWindows(m_CurrentArea);
 
                 vm.ShutdownRequested += (sender, force) =>
                 {
@@ -1321,6 +1414,9 @@ namespace Leibit.Client.WPF.ViewModels
                     __Exit();
                 };
             }
+
+            if (window.DataContext is IRefreshable refreshable)
+                refreshable.Refresh(m_CurrentArea);
         }
         #endregion
 
@@ -1367,10 +1463,12 @@ namespace Leibit.Client.WPF.ViewModels
             m_EstwSelectionCommand.SetCanExecute(true);
             m_TrainProgressInformationCommand.SetCanExecute(true);
             m_DisplayCommand.SetCanExecute(true);
+            m_CurrentStatisticsCommand.SetCanExecute(true);
+            m_HistoricalStatisticsCommand.SetCanExecute(true);
             m_SystemStateCommand.SetCanExecute(true);
             m_RemindersCommand.SetCanExecute(true);
             IsTrainScheduleEnabled = true;
-
+            AreStatisticsEnabled = true;
 
             m_CancellationTokenSource = new CancellationTokenSource();
             m_RefreshingThread = new Thread(() => __Refresh(m_CurrentArea, m_CancellationTokenSource.Token));
@@ -1412,33 +1510,42 @@ namespace Leibit.Client.WPF.ViewModels
             {
                 var Result = m_LiveDataBll.RefreshLiveData(Area);
 
-                if (Result.Succeeded && Result.Result)
+                if (cancellationToken.IsCancellationRequested)
+                    break;
+
+                if (Result.Succeeded)
                 {
-                    List<IRefreshable> vmList = null;
-                    Application.Current?.Dispatcher?.Invoke(() => vmList = ChildWindows.Select(w => w.DataContext).Where(vm => vm is IRefreshable).Cast<IRefreshable>().ToList());
-
-                    if (cancellationToken.IsCancellationRequested)
-                        break;
-
-                    foreach (var vm in vmList)
+                    if (Result.Result)
                     {
-                        try
-                        {
-                            vm.Refresh(Area);
-                        }
-                        catch (Exception ex)
-                        {
-                            Application.Current?.Dispatcher?.Invoke(() => __ShowErrorWindow(ex.ToString()));
-                        }
+                        __RefreshChildWindows(Area);
+                        OnPropertyChanged(nameof(ConnectedESTWs));
+                        __ProcessReminders(Area);
                     }
-
-                    OnPropertyChanged(nameof(ConnectedESTWs));
-                    __ProcessReminders(Area);
                 }
                 else
                     Application.Current?.Dispatcher?.Invoke(() => __ShowErrorWindow(Result.Message));
 
                 Thread.Sleep(500);
+            }
+        }
+        #endregion
+
+        #region [__RefreshChildWindows]
+        private void __RefreshChildWindows(Area Area)
+        {
+            List<IRefreshable> vmList = null;
+            Application.Current?.Dispatcher?.Invoke(() => vmList = ChildWindows.Select(w => w.DataContext).Where(vm => vm is IRefreshable).Cast<IRefreshable>().ToList());
+
+            foreach (var vm in vmList)
+            {
+                try
+                {
+                    vm.Refresh(Area);
+                }
+                catch (Exception ex)
+                {
+                    Application.Current?.Dispatcher?.Invoke(() => __ShowErrorWindow(ex.ToString()));
+                }
             }
         }
         #endregion

@@ -66,6 +66,8 @@ Folgende Simulationen werden aktuell unterstützt:
     - Verden
     - Wunstorf
 - Bereich Nordrhein-Westfalen
+    - Köln Hbf (NEU)
+    - Köln-Deutz (NEU)
     - Köln-Mülheim
     - Solingen
     - Wuppertal Hbf
@@ -81,7 +83,7 @@ Folgende Simulationen werden aktuell unterstützt:
     - Augsburg Hbf
     - Augsburg-Hochzoll
     - Aulendorf
-    - Bludenz (NEU)
+    - Bludenz
     - Bregenz
     - Buchloe
     - Feldkirch
@@ -89,10 +91,10 @@ Folgende Simulationen werden aktuell unterstützt:
     - Garmisch-Partenkirchen
     - Geltendorf
     - Immenstadt
-    - Innsbruck (NEU)
-    - Innsbruck-West (NEU)
+    - Innsbruck
+    - Innsbruck-West
     - Kempten
-    - Landeck (NEU)
+    - Landeck
     - Lindau
     - Memmingen
     - München Hbf Nordseite

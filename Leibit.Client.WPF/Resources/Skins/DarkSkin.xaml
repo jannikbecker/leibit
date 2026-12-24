@@ -6,6 +6,10 @@
     <!-- Common-->
     <SolidColorBrush x:Key="TextForeground" Color="White"/>
     <SolidColorBrush x:Key="WindowBackground" Color="#111"/>
+    
+    <!-- ToolTip -->
+    <SolidColorBrush x:Key="ToolTipForeground" Color="#ddd"/>
+    <SolidColorBrush x:Key="ToolTipBackground" Color="#1a1a1a"/>
 
     <!-- Main View -->
     <SolidColorBrush x:Key="MainViewBackground" Color="#222"/>
@@ -41,6 +45,11 @@
 
     <!-- Train Schedule -->
     <SolidColorBrush x:Key="TrainScheduleLineColor" Color="#ccc"/>
+    
+    <!-- Statistics -->
+    <SolidColorBrush x:Key="StatisticsNumberOfTrainsLine" Color="Cyan"/>
+    <SolidColorBrush x:Key="StatisticsDelaySumLine" Color="OrangeRed"/>
+    <SolidColorBrush x:Key="StatisticsOnTimeRateLine" Color="LightGreen"/>
 
     <!-- TextBox -->
     <Style TargetType="TextBox">
@@ -160,6 +169,14 @@
                 </DataTemplate>
             </Setter.Value>
         </Setter>
+    </Style>
+
+    <!-- ToolTip -->
+    <Style TargetType="ToolTip">
+        <Setter Property="Foreground" Value="{StaticResource ToolTipForeground}"/>
+        <Setter Property="Background" Value="{StaticResource ToolTipBackground}"/>
+        <Setter Property="BorderBrush" Value="#ccc"/>
+        <Setter Property="BorderThickness" Value="1"/>
     </Style>
 
     <!-- CheckBox -->
@@ -491,7 +508,7 @@
             </Trigger>
         </Style.Triggers>
     </Style>
-
+    
     <!-- ContextMenu -->
     <Style TargetType="ContextMenu">
         <Setter Property="Foreground" Value="{StaticResource TextForeground}"/>
@@ -672,4 +689,6 @@
     <BitmapImage x:Key="imgReminders" UriSource="/Leibit;component/Resources/Images/Dark/reminders.png" />
     <BitmapImage x:Key="imgUndo" UriSource="/Leibit;component/Resources/Images/Dark/undo.png" />
     <BitmapImage x:Key="imgDone" UriSource="/Leibit;component/Resources/Images/Dark/done.png" />
+    <BitmapImage x:Key="imgStatistics" UriSource="/Leibit;component/Resources/Images/Dark/statistics.png" />
+    <BitmapImage x:Key="imgBack" UriSource="/Leibit;component/Resources/Images/Dark/arrow_back.png" />
 </ResourceDictionary>

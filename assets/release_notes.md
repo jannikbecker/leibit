@@ -3,8 +3,6 @@ Die Datei *Setup.exe* herunterladen und ausführen. Nach wenigen Sekunden starte
 
 # Neue Funktionen in dieser Version
 - Integration folgender neuer Simulationen:
-    - Bludenz
-    - Innsbruck
-    - Innsbruck-West
-    - Landeck
-- Fehlerbehebungen in der Simulation Heigenbrücken
+    - Köln Hbf
+    - Köln-Deutz
+- Neues Feature Statistiken. Weitere Infos hierzu im Forum oder Wiki.

@@ -541,7 +541,7 @@ namespace Leibit.BLL
 
                     if (Stop == 60)
                         Handling = eHandling.Start;
-                    else if (sHandling == " ")
+                    else if (sHandling == " " || sHandling == "H")
                         Handling = eHandling.StopPassengerTrain;
                     else if (sHandling == "X")
                         Handling = eHandling.StopFreightTrain;

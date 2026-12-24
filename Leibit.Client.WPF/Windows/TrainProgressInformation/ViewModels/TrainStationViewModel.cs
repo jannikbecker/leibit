@@ -20,6 +20,7 @@ namespace Leibit.Client.WPF.Windows.TrainProgressInformation.ViewModels
             Track = schedule.Track;
             LocalOrders = schedule.LocalOrders.IsNotNullOrWhiteSpace() ? 'J' : ' ';
             LocalOrdersToolTip = schedule.LocalOrders;
+            Remark = schedule.Remark;
 
             Arrival = schedule.Arrival;
             Departure = schedule.Departure;
@@ -306,6 +307,14 @@ namespace Leibit.Client.WPF.Windows.TrainProgressInformation.ViewModels
 
         #region [LocalOrdersToolTip]
         public string LocalOrdersToolTip
+        {
+            get => Get<string>();
+            set => Set(value);
+        }
+        #endregion
+
+        #region [Remark]
+        public string Remark
         {
             get => Get<string>();
             set => Set(value);
